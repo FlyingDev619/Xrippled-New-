@@ -1,0 +1,100 @@
+.risk {
+  max-width: 1440px;
+  min-width: 375px;
+  width: 100%;
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 100px 200px;
+    width: 100%;
+
+    @include mq(desktop, max) {
+      padding: 30px 20px;
+    }
+  }
+
+  &-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    &__title {
+      font: 500 50px / 60px Epilogue;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: -8%;
+      text-align: center;
+
+      @include mq(tablet-wide, max) {
+        font: 500 32px / 40px Epilogue;
+      }
+    }
+
+    &__description {
+      font: 400 20px / 28px Trebuchet MS;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: -4%;
+      text-align: center;
+    }
+  }
+  &-info {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+    @include mq(tablet-wide, max) {
+      flex-direction: column;
+    }
+
+    &__card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border: 1px solid #e8e9ed;
+
+      border-radius: 16px;
+      padding: 20px;
+      width: calc((100% - 2 * 16px) / 3);
+      @include themify($themes) {
+        border-color: themed("border-primary");
+        background-color: themed("card-secondary");
+      }
+
+      @include mq(tablet-wide, max) {
+        width: 100%;
+      }
+
+      .card {
+        &-icon {
+          width: 32px;
+          height: 32px;
+        }
+        &-info {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+          &__title {
+            font: 700 24px / 32px Trebuchet MS;
+            @include themify($themes) {
+              color: themed("secondary");
+            }
+            letter-spacing: -4%;
+          }
+          &__description {
+            font: 400 16px / 24px Trebuchet MS;
+            @include themify($themes) {
+              color: themed("text-secondary");
+            }
+            letter-spacing: 0%;
+          }
+        }
+      }
+    }
+  }
+}

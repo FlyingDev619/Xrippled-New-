@@ -1,0 +1,624 @@
+.card {
+  &:hover {
+    cursor: pointer;
+    transform: translateY(-5px);
+    transition: all 0.3s ease-in-out;
+  }
+
+  &-primary {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 218px;
+    border: 1px solid #e8e9ed;
+    border-radius: 16px;
+    padding: 20px;
+    background-color: white;
+
+    @include mq(tablet, max) {
+      justify-content: unset;
+      gap: 16px;
+      height: auto;
+    }
+
+    &__title {
+      font: 700 20px / 28px Trebuchet MS;
+      color: #42475f;
+      letter-spacing: -4%;
+    }
+
+    &__info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      strong {
+        font: 700 48px Trebuchet MS;
+        letter-spacing: -4%;
+        color: #42475f;
+      }
+
+      p {
+        font: 400 14px / 20px Trebuchet MS;
+        color: #6a6b7a;
+        letter-spacing: 0%;
+      }
+    }
+    &.yellow {
+      width: calc((100% - 4 * 16px) / 5);
+      @include mq(tablet, max) {
+        width: calc((100% - 16px) / 2);
+      }
+      background-color: #ffddb4;
+    }
+    &.blue {
+      width: calc((100% - 4 * 16px) / 5);
+      @include mq(tablet, max) {
+        width: calc((100% - 16px) / 2);
+      }
+      background-color: #b5ddff;
+    }
+    &.pink {
+      width: calc((100% - 4 * 16px) / 5);
+      @include mq(tablet, max) {
+        width: 100%;
+      }
+      background-color: #c0ccff;
+    }
+
+    &.extend {
+      width: calc((100% - 4 * 16px) / 5);
+      @include mq(tablet, max) {
+        width: 100%;
+      }
+      overflow: hidden;
+      span {
+        font: 700 14px / 17px Trebuchet MS;
+        color: #42475f;
+        letter-spacing: -4%;
+      }
+    }
+  }
+
+  &-secondary {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: calc((100% - 4 * 16px) / 5);
+    height: 218px;
+    border: 1px solid #e8e9ed;
+    border-radius: 16px;
+    padding: 20px;
+    @include themify($themes) {
+      background-color: themed("card-secondary");
+      color: themed("secondary");
+      border-color: themed("border-primary");
+    }
+
+    @include mq(tablet, max) {
+      justify-content: unset;
+      gap: 16px;
+      width: calc((100% - 16px) / 2);
+      height: auto;
+    }
+
+    &__icon {
+      width: 32px;
+      height: 32px;
+    }
+
+    &__info {
+      .info {
+        &-title {
+          font: 700 24px / 32px Trebuchet MS;
+          @include themify($themes) {
+            color: themed("secondary");
+          }
+          letter-spacing: -4%;
+        }
+        &-description {
+          font: 400 16px / 24px Trebuchet MS;
+          color: #6a6b7a;
+          letter-spacing: 0%;
+        }
+      }
+    }
+    &.extend {
+      width: calc((100% - 4 * 16px) / 5 * 2 + 16px);
+      @include mq(tablet, max) {
+        width: 100%;
+      }
+    }
+  }
+
+  &-normal {
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    border: 1px solid #e8e9ed;
+    border-radius: 16px;
+    padding: 20px;
+
+    @include themify($themes) {
+      background-color: themed("card-secondary");
+      color: themed("secondary");
+      border-color: themed("border-primary");
+    }
+
+    &__icon {
+      width: 32px;
+      height: 32px;
+    }
+
+    &__info {
+      h4 {
+        font: 700 24px / 32px Trebuchet MS;
+        letter-spacing: -4%;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+      }
+      p {
+        font: 400 16px / 24px Trebuchet MS;
+        letter-spacing: 0%;
+        color: #6a6b7a;
+      }
+    }
+  }
+
+  &-utility {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    &__explanation {
+      h6 {
+        font: 700 20px / 26px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: -4%;
+      }
+      p {
+        max-width: 400px;
+        font: 400 16px / 24px Trebuchet MS;
+        color: #6a6b7a;
+        letter-spacing: 0%;
+
+        @include mq(tablet-wide, max) {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+
+  &-group {
+    width: 100%;
+    display: grid;
+    grid-gap: 16px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-areas:
+      "pricing presale presale presale amount"
+      "pricing reward reward token token";
+
+    @include mq(tablet, max) {
+      grid-template-columns: 1fr;
+      grid-template-areas: "presale" "token" "amount" "pricing" "reward";
+    }
+
+    .card {
+      &-pricing {
+        grid-area: pricing;
+        width: 100%;
+      }
+      &-primary {
+        grid-area: amount;
+        width: 100%;
+      }
+      &-secondary {
+        grid-area: reward;
+        width: 100%;
+      }
+      &-notitle {
+        grid-area: token;
+        width: 100%;
+      }
+      &-secondary.pre {
+        grid-area: presale;
+        width: 100%;
+      }
+    }
+  }
+
+  &-pricing {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 16px;
+    padding: 20px;
+    @include themify($themes) {
+      background-color: themed("card-secondary");
+      border-color: themed("border-primary");
+    }
+    @include mq(tablet, max) {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    &__header {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      img {
+        width: 32px;
+        height: 32px;
+      }
+
+      strong {
+        font: 700 24px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: -4%;
+      }
+    }
+
+    &__content {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 2px;
+
+      .price {
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+
+        &-percentage {
+          display: flex;
+          align-items: center;
+          font: 400 14px / 16px Trebuchet MS;
+          letter-spacing: -4%;
+          color: #999aa3;
+        }
+
+        &-number {
+          display: flex;
+          justify-content: center;
+          flex: 1;
+          border-radius: 6px;
+          padding: 7px 0px;
+          font: 400 14px Trebuchet MS;
+          letter-spacing: -4%;
+          color: #42475f;
+
+          &.number1 {
+            @include themify($themes) {
+              background-color: themed("number1");
+            }
+            padding: 42px 0px;
+          }
+          &.number2 {
+            @include themify($themes) {
+              background-color: themed("number2");
+            }
+          }
+          &.number3 {
+            @include themify($themes) {
+              background-color: themed("number3");
+            }
+          }
+          &.number4 {
+            @include themify($themes) {
+              background-color: themed("number4");
+            }
+          }
+          &.number5 {
+            @include themify($themes) {
+              background-color: themed("number5");
+            }
+          }
+          &.number6 {
+            @include themify($themes) {
+              background-color: themed("number6");
+            }
+          }
+          &.number7 {
+            @include themify($themes) {
+              background-color: themed("number7");
+            }
+          }
+          &.number8 {
+            @include themify($themes) {
+              background-color: themed("number8");
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &-notitle {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid #e8e9ed;
+    border-radius: 16px;
+    padding: 20px;
+    @include themify($themes) {
+      background-color: themed("card-secondary");
+      color: themed("secondary");
+      border-color: themed("border-primary");
+    }
+
+    &__icon {
+      width: 32px;
+      height: 32px;
+    }
+
+    &__description {
+      font: 700 20px / 30px Trebuchet MS;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: -4%;
+    }
+  }
+
+  &-done {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 138px;
+    height: 140px;
+
+    &.presale-done {
+      top: 29.85%;
+      left: 13.88%;
+    }
+
+    &.airdrop-done {
+      top: 45.42%;
+      left: 27.5%;
+    }
+
+    &__image {
+      width: 32px;
+      height: 32px;
+
+      @include mq(desktop-wide, min) {
+        top: 55%;
+      }
+    }
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      h5 {
+        font: 700 24px / 32px Trebuchet MS;
+        color: #999aa3;
+        letter-spacing: -4%;
+      }
+
+      p {
+        font: 400 16px / 24px Trebuchet MS;
+        color: #999aa3;
+        letter-spacing: 0%;
+      }
+    }
+  }
+
+  &-now {
+    position: absolute;
+    bottom: -76px;
+    left: 38.05%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 177px;
+    height: 80px;
+    &__image {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+
+      img {
+        width: 20px;
+        height: 17px;
+      }
+    }
+    &__content {
+      display: flex;
+      flex-direction: column;
+      border: 1px dashed black;
+      border-radius: 12px;
+      padding: 8px 12px;
+      box-shadow: 0px 1px 2px 0px #0000001f;
+      @include themify($themes) {
+        background-color: themed("button-primary");
+      }
+
+      h5 {
+        font: 400 12px / 16px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: 0%;
+      }
+
+      p {
+        font: 700 16px / 24px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: -4%;
+      }
+    }
+  }
+
+  &-next {
+    position: absolute;
+    top: 26%;
+    left: 41.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 200px;
+    height: 186px;
+    padding: 16px 0px;
+
+    @include mq(desktop-wide, max) {
+      top: 24%;
+    }
+
+    &__image {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      padding: 0px 16px;
+
+      img {
+        width: 32px;
+        height: 32px;
+      }
+    }
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      border: 1px solid #e8e9ed;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0px 1px 2px 0px #0000001f;
+      background-color: white;
+      @include themify($themes) {
+        background-color: themed("button-primary");
+      }
+
+      h5 {
+        font: 700 24px / 32px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: -4%;
+      }
+
+      p {
+        font: 400 16px / 24px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: 0%;
+      }
+    }
+  }
+
+  &-future {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 208px;
+    padding: 16px 0px;
+
+    &.listing-future {
+      top: 54%;
+      left: 57.5%;
+    }
+
+    &.expansion-future {
+      top: 31.71%;
+      left: 72.22%;
+    }
+
+    &__image {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      padding: 0px 16px;
+
+      img {
+        width: 32px;
+        height: 32px;
+      }
+    }
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 16px;
+      h5 {
+        font: 700 24px / 32px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: -4%;
+      }
+
+      p {
+        font: 400 16px / 24px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        letter-spacing: 0%;
+      }
+    }
+  }
+  &-mobile {
+    position: absolute;
+    height: 76px;
+
+    h5 {
+      font: 700 20px / 24px Trebuchet MS;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: -4%;
+    }
+
+    p {
+      font: 400 16px / 24px Trebuchet MS;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: 0%;
+    }
+
+    &.presale-mobile {
+      top: 363px;
+      left: 20px;
+    }
+
+    &.airdrop-mobile {
+      top: 602px;
+      right: 16px;
+    }
+
+    &.staking-mobile {
+      top: 756px;
+      left: 20px;
+      width: 195px;
+    }
+
+    &.listing-mobile {
+      top: 1053px;
+      right: 73px;
+    }
+
+    &.expansion-mobile {
+      top: 1254px;
+      left: 20px;
+      width: 176px;
+    }
+  }
+}

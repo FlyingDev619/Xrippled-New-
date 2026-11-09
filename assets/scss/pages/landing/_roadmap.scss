@@ -1,0 +1,96 @@
+.roadmap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 375px;
+  width: 100%;
+
+  @include mq(desktop, max) {
+    width: auto;
+    height: auto;
+  }
+
+  & .container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 32px;
+    margin: 0;
+    padding: 100px 0px;
+    max-width: none;
+    width: 100%;
+
+    @include mq(desktop, max) {
+      padding: 32px 20px;
+    }
+  }
+
+  &-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    &__title {
+      font: 500 50px / 60px Epilogue;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: -8%;
+      text-align: center;
+    }
+    &__description {
+      font: 400 20px / 28px Trebuchet MS;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      letter-spacing: -4%;
+      text-align: center;
+    }
+  }
+
+  &-chart {
+    position: relative;
+    width: 100%;
+
+    @include mq(desktop, max) {
+      display: none;
+    }
+
+    .chart {
+      &-background {
+        width: 100%;
+        height: auto;
+        z-index: -51;
+
+        @include mq(desktop, max) {
+          display: none;
+        }
+
+        @include themify($themes) {
+          content: url(themed("roadmap-background"));
+        }
+      }
+    }
+  }
+
+  &-mobilechart {
+    display: none;
+
+    @include mq(desktop, max) {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+
+    &__background {
+      display: none;
+      @include mq(desktop, max) {
+        display: flex;
+      }
+      @include themify($themes) {
+        content: url(themed("roadmap-background-mobile"));
+      }
+    }
+  }
+}

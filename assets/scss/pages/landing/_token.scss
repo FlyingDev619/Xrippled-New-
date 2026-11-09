@@ -1,0 +1,173 @@
+.token {
+  display: flex;
+  flex-direction: column;
+  min-width: 375px;
+  width: 100%;
+  @include themify($themes) {
+    background: themed("token-background");
+  }
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 100px 200px;
+    max-width: 1440px;
+
+    @include mq(desktop, max) {
+      gap: 40px;
+      padding: 32px 20px;
+    }
+  }
+
+  &-explanation {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+
+    @include mq(desktop, max) {
+      flex-direction: column;
+      gap: 20px;
+    }
+    &__title {
+      font: 500 50px / 60px Epilogue;
+      letter-spacing: -8%;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+      white-space: nowrap;
+
+      @include mq(tablet, max) {
+        font: 500 28px / 36px Epilogue;
+      }
+    }
+
+    &__text {
+      font: 400 20px / 30px Trebuchet MS;
+      letter-spacing: -4%;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+    }
+  }
+
+  &-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    .info {
+      &-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        span {
+          width: fit-content;
+          border-radius: 8px;
+          padding: 6px 12px;
+          font: 700 14px / 20px Trebuchet MS;
+          font-family: Trebuchet MS;
+          letter-spacing: 0px;
+          background-color: rgba(244, 82, 99, 0.16);
+          color: #f45263;
+        }
+        span::before {
+          content: "\25cf ";
+        }
+        h3 {
+          font: 500 40px / 50px Epilogue;
+          letter-spacing: -8%;
+          @include themify($themes) {
+            color: themed("secondary");
+          }
+          text-align: center;
+
+          @include mq(desktop, max) {
+            font: 500 28px / 36px Epilogue;
+          }
+        }
+      }
+
+      &-body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 100%;
+        height: 60px;
+        border: 1px solid #e8e9ed;
+        border-radius: 24px;
+        @include themify($themes) {
+          background-color: themed("progress-primary");
+        }
+        box-shadow: 0px 1px 12px 0px #00000033 inset;
+
+        &__text {
+          font: 700 30px Trebuchet MS;
+          font-family: Trebuchet MS;
+          line-height: 100%;
+          letter-spacing: -4%;
+          text-align: center;
+          vertical-align: middle;
+          @include themify($themes) {
+            color: themed("secondary");
+          }
+
+          @include mq(desktop, max) {
+            font: 700 20px Trebuchet MS;
+            line-height: 60px;
+          }
+        }
+        &__progress {
+          position: absolute;
+          top: 0px;
+          left: 0px;
+          width: 59%;
+          height: 58px;
+          border: 1px solid black;
+          border-radius: 24px;
+          background: linear-gradient(
+            90deg,
+            #17142d 0%,
+            #3b2575 33%,
+            #1f4bb0 66%,
+            #03a5ed 100%
+          );
+          overflow: hidden;
+          z-index: 5;
+          strong {
+            text-align: center;
+            vertical-align: middle;
+            font: 700 30px Trebuchet MS;
+            letter-spacing: -4%;
+            color: white;
+            display: block;
+            width: 170%;
+            line-height: 56px;
+
+            @include mq(desktop, max) {
+              font: 700 20px Trebuchet MS;
+              line-height: 56px;
+            }
+          }
+        }
+      }
+      &-explanation {
+        font: 400 20px / 28px Trebuchet MS;
+        letter-spacing: -4%;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+        text-align: center;
+
+        strong {
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}

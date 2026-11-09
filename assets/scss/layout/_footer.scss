@@ -1,0 +1,297 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the footer of the site/application.
+// -----------------------------------------------------------------------------
+.footer {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  min-width: 375px;
+  width: 100%;
+  @include themify($themes) {
+    background-color: themed("background-secondary");
+  }
+
+  @media screen and (max-width: 1660px) {
+    overflow: hidden;
+  }
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 1440px;
+    width: 100%;
+    height: 572px;
+    margin: 0;
+    padding: 100px 200px 200px 200px;
+
+    @include mq(desktop, max) {
+      height: 686px;
+      padding: 24px 20px;
+    }
+
+    z-index: 5;
+  }
+
+  &-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    @include mq(desktop, max) {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .top {
+      &-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        @include mq(desktop, max) {
+          flex-direction: row;
+        }
+
+        .info {
+          &-logo {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 8px;
+            height: fit-content;
+
+            &__img {
+              width: 48px;
+              height: 48px;
+
+              @include mq(desktop-middle, max) {
+                width: 34px;
+                height: 34px;
+              }
+            }
+            &__text {
+              font: 700 32px / 28px Trebuchet MS;
+
+              @include mq(tablet-wide, max) {
+                font: 700 24px / 24px Trebuchet MS;
+              }
+
+              @include themify($themes) {
+                color: themed("secondary");
+              }
+
+              &::after {
+                content: "\02D9";
+              }
+            }
+          }
+
+          &-group {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 16px;
+
+            .group {
+              &-actions {
+                list-style: none;
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-start;
+                gap: 16px;
+                &__link {
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  width: 32px;
+                  height: 32px;
+                  border: 0.5px solid #e8e9ed;
+                  border-radius: 50%;
+                  img {
+                    @include dark-mode() {
+                      filter: invert(1);
+                    }
+                  }
+
+                  &:hover {
+                    cursor: pointer;
+                    background-color: #606060;
+                    transition: all ease-in-out 0.3s;
+                  }
+                }
+              }
+              &-detail {
+                font: 400 11.4px / 15.6px Trebuchet MS;
+                @include themify($themes) {
+                  color: themed("secondary");
+                }
+              }
+            }
+          }
+        }
+      }
+
+      &-links {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+
+        @include mq(desktop, max) {
+          flex-wrap: wrap;
+        }
+        .links {
+          &-group {
+            list-style: none;
+            display: flex;
+            flex-direction: row;
+            width: 156px;
+
+            @include mq(desktop, max) {
+              width: calc((100% - 20px) / 2);
+            }
+
+            .group {
+              &-items {
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                width: 100%;
+
+                &__item {
+                  font: 400 14px / 20px Trebuchet MS;
+                  @include themify($themes) {
+                    color: themed("secondary");
+                  }
+
+                  a {
+                    @include themify($themes) {
+                      color: themed("secondary");
+                    }
+                  }
+
+                  .button-watch {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    gap: 12px;
+                    width: 100%;
+                    border: 1px solid black;
+                    border-radius: 8px;
+                    margin-top: 8px;
+                    padding: 8px;
+                    @include themify($themes) {
+                      background-color: themed("border-primary");
+                    }
+                    font: 400 13.5px / 14px Trebuchet MS;
+                    @include themify($themes) {
+                      color: themed("secondary");
+                    }
+
+                    img {
+                      width: 45px;
+                      height: 32px;
+                    }
+
+                    &:hover {
+                      background-color: #c5cad1 !important;
+                      transition: all ease-in-out 0.3s;
+                      cursor: pointer;
+                    }
+
+                    @include mq(desktop, max) {
+                      border: none;
+                    }
+                  }
+                }
+
+                &__header {
+                  margin-bottom: 8px;
+                  font-size: 18px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &-devider {
+    display: block;
+    width: 100%;
+    height: 1px;
+    border: 0;
+    @include themify($themes) {
+      background-color: themed("border-primary");
+    }
+  }
+
+  &-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    @include mq(desktop, max) {
+      justify-content: center;
+      align-items: center;
+    }
+    @include mq(desktop, max) {
+      flex-direction: column-reverse;
+      align-items: center;
+      gap: 20px;
+    }
+    .bottom {
+      &-copyright {
+        font: 400 12px / 18px Trebuchet MS;
+        @include themify($themes) {
+          color: themed("secondary");
+        }
+      }
+
+      &-links {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 24px;
+
+        &__link {
+          a {
+            font: 400 12px / 18px Trebuchet MS;
+            @include themify($themes) {
+              color: themed("secondary");
+            }
+          }
+        }
+
+        @include mq(desktop, max) {
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  &-background {
+    display: flex;
+    position: absolute;
+    width: 100%;
+    bottom: 0px;
+    align-items: center;
+
+    @include mq(tablet-wide, max) {
+      min-width: 830px;
+      bottom: -60px;
+    }
+
+    @include themify($themes) {
+      content: url(themed("footer-background"));
+    }
+
+    img {
+      width: 100%;
+    }
+  }
+}

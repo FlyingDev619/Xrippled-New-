@@ -1,0 +1,57 @@
+.distribution {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  max-width: 1440px;
+  width: 100%;
+
+  & .container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 100px 200px;
+    width: 100%;
+
+    @include mq(desktop, max) {
+      padding: 32px 20px;
+    }
+
+    @include mq(tablet-wide, max) {
+      flex-direction: column;
+    }
+  }
+
+  &-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    h2 {
+      font: 500 50px / 60px Epilogue;
+      letter-spacing: -8%;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+
+      @include mq(tablet, max) {
+        font: 500 32px / 40px Epilogue;
+      }
+    }
+
+    p {
+      font: 400 20px / 28px Trebuchet MS;
+      letter-spacing: -4%;
+      @include themify($themes) {
+        color: themed("secondary");
+      }
+    }
+  }
+
+  &-body {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}

@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xrippled</title>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo-img.svg" />
+    <!-- Import Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,900;1,900&family=Oswald:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.min.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-info">
+          <button class="hamburger" onclick="toggleHamburger()">
+            <span class="hamburger-default"></span>
+          </button>
+          <a class="info-logo" href="/">
+            <img
+              class="info-logo__image"
+              src="assets/img/logo-img.svg"
+              alt="Xrippled"
+            />
+            <span class="info-logo__text">Xrippled</span>
+          </a>
+        </div>
+        <nav class="header-nav">
+          <ul class="nav-menu">
+            <li class="nav-menu__item">
+              <a href="#hero">Home</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#token">Token</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#staking">Staking</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#roadmap">Roadmap</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-buttons">
+          <button class="header-buttons__language button-primary">
+            <img src="assets/img/global.svg" class="lang" alt="Language" />
+          </button>
+          <button
+            class="header-buttons__theme button-primary"
+            onclick="toggleTheme()"
+          >
+            <img class="theme" alt="Theme" />
+          </button>
+          <button class="header-buttons__wallet button-secondary">
+            <img src="assets/img/wallet.svg" alt="Wallet" />
+            <span>CONNECT WALLET</span>
+          </button>
+        </div>
+      </div>
+      <ul class="dropdown">
+        <li class="dropdown-item">
+          <a class="dropdown-item__link" href="#hero">Home</a>
+        </li>
+        <li class="dropdown-item">
+          <a class="dropdown-item__link" href="#token">Token</a>
+        </li>
+        <li class="dropdown-item">
+          <a class="dropdown-item__link" href="#staking">Staking</a>
+        </li>
+        <li class="dropdown-item">
+          <a class="dropdown-item__link" href="#roadmap">Roadmap</a>
+        </li>
+      </ul>
+    </header>
+    <!-- /Header -->
+
+    <!-- Main -->
+    <main class="main" role="main">
+      <!-- Begin Hero Section -->
+      <section id="hero" class="hero">
+        <div class="container">
+          <div class="hero-info">
+            <a class="info-link" href="/news">
+              <span class="info-link__new">NEW</span>
+              <span class="info-link__detail"
+                >Read our future of investment manifesto →</span
+              >
+            </a>
+            <h1 class="info-title">
+              Driving Innovation<br />Trades with Xrippled
+            </h1>
+            <p class="info-description">
+              decentralized trading, incentivize participation in the Ripple
+              ecosystem, and drive liquidity and adoption.
+            </p>
+          </div>
+          <button class="hero-button button-connect">
+            <img src="assets/img/wallet.svg" alt="Wallet" />
+            <span>CONNECT WALLET</span>
+          </button>
+        </div>
+        <picture class="hero-background"><img alt="hero-background"/></picture>
+        <picture class="hero-ripple"
+          ><img src="assets/img/hero-ripple.svg" alt="hero-ripple"
+        /></picture>
+        <picture class="hero-coin1"
+          ><img src="assets/img/coin1.png" alt="coin1"
+        /></picture>
+        <picture class="hero-coin2"
+          ><img src="assets/img/coin2.png" alt="coin2"
+        /></picture>
+        <picture class="hero-coin3"
+          ><img src="assets/img/coin3.png" alt="coin3"
+        /></picture>
+        <picture class="hero-coin4"
+          ><img src="assets/img/coin4.png" alt="coin4"
+        /></picture>
+      </section>
+      <!-- End Hero Section -->
+
+      <!-- Begin Token Section -->
+      <section id="token" class="token">
+        <div class="container">
+          <div class="token-explanation">
+            <h2 class="token-explanation__title">What is Xrippled?</h2>
+            <p class="token-explanation__text">
+              The Xrippled Token (XRT) offers an innovative approach to building
+              a sustainable and thriving ecosystem on the Ripple network. With
+              robust staking rewards, liquidity provisions, and incentivization
+              mechanisms, XRT is poised to drive engagement and adoption.
+            </p>
+          </div>
+          <div class="token-info">
+            <div class="info-head">
+              <span class="info-head__badge"> LIVE SUPPLY</span>
+              <h3 class="info-head__title">Token Supply</h3>
+            </div>
+            <div class="info-body">
+              <span class="info-body__text">5,000,000 / 10,000,000 XRT</span>
+              <span class="info-body__progress">
+                <strong>5,000,000 / 10,000,000 XRT</strong>
+              </span>
+            </div>
+            <span class="info-explanation"
+              >Initial Circulating Supply <strong>30,000,000 XRT</strong> via
+              pre-sale and airdrops</span
+            >
+          </div>
+        </div>
+      </section>
+      <!-- End Token Section -->
+
+      <!-- Begin Utility Section -->
+      <section id="utility" class="utility">
+        <div class="container">
+          <div class="utility-info">
+            <h2 class="info-head">Utility</h2>
+            <ul class="info-body">
+              <li class="info-body__card card-utility">
+                <img
+                  class="card-utility__icon"
+                  src="assets/img/cardholder1.png"
+                  alt="cardholder"
+                />
+                <div class="card-utility__explanation">
+                  <h6 class="explanation-title">Payments</h6>
+                  <p class="explanation-description">
+                    Initial Circulating Supply 30,000,000 XRT via pre-sale and
+                    airdrops
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card-utility">
+                <img
+                  class="card-utility__icon"
+                  src="assets/img/safesquare.png"
+                  alt="cardholder"
+                />
+                <div class="card-utility__explanation">
+                  <h6 class="explanation-title">Staking Rewards</h6>
+                  <p class="explanation-description">
+                    Provide high-yield staking incentives, which gradually
+                    reduce over time, encouraging early adoption and long-term
+                    commitment.
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card-utility">
+                <img
+                  class="card-utility__icon"
+                  src="assets/img/waterdrops.png"
+                  alt="cardholder"
+                />
+                <div class="card-utility__explanation">
+                  <h6 class="explanation-title">Liquidity</h6>
+                  <p class="explanation-description">
+                    Drive trading activity on Ripple's decentralized exchange
+                    (DEX).
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card-utility">
+                <img
+                  class="card-utility__icon"
+                  src="assets/img/cardholder2.png"
+                  alt="cardholder"
+                />
+                <div class="card-utility__explanation">
+                  <h6 class="explanation-title">Incentives</h6>
+                  <p class="explanation-description">
+                    Support ecosystem growth by rewarding developers and
+                    participants.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <picture class="utility-image">
+            <img src="assets/img/utility-bg.png" alt="utility" />
+          </picture>
+        </div>
+      </section>
+      <!-- End Utility Section -->
+
+      <!-- Begin Fair Distribution -->
+      <section id="distribution" class="distribution">
+        <div class="container">
+          <div class="distribution-header">
+            <h2 class="distribution-header__title">Fair Distribution</h2>
+            <p class="distribution-header__description">
+              The token distribution strategy is as follows:
+            </p>
+          </div>
+          <div class="distribution-body">
+            <div class="distirbution-body__card card card-primary yellow">
+              <h5 class="card-primary__title">Founders</h5>
+              <div class="card-primary__info">
+                <strong>10%</strong>
+                <p>10,000,000 XRT</p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-primary blue">
+              <h5 class="card-primary__title">Airdrops</h5>
+              <div class="card-primary__info">
+                <strong>10%</strong>
+                <p>10,000,000 XRT</p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-primary pink">
+              <h5 class="card-primary__title">Initial Token Pre-Sale</h5>
+              <div class="card-primary__info">
+                <strong>10%</strong>
+                <p>10,000,000 XRT</p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-secondary extend">
+              <img
+                class="card-secondary__icon"
+                src="assets/img/stopwatch.png"
+                alt="cardholder"
+              />
+              <div class="card-secondary__info">
+                <strong class="info-title">Vesting Period</strong>
+                <p class="info-description">
+                  Locked for 12 months, then gradually released over 24 months
+                  to align withproject milestones.
+                </p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-secondary">
+              <img
+                class="card-secondary__icon"
+                src="assets/img/Plain.png"
+                alt="cardholder"
+              />
+              <div class="card-secondary__info">
+                <strong class="info-title">Purpose</strong>
+                <p class="info-description">
+                  Fund development, marketing, and operations.
+                </p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-secondary">
+              <img
+                class="card-secondary__icon"
+                src="assets/img/Plain.png"
+                alt="cardholder"
+              />
+              <div class="card-secondary__info">
+                <strong class="info-title">Objective</strong>
+                <p class="info-description">
+                  Reward early supporters and promote adoption.
+                </p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-secondary">
+              <img
+                class="card-secondary__icon"
+                src="assets/img/Command.png"
+                alt="cardholder"
+              />
+              <div class="card-secondary__info">
+                <strong class="info-title">Schedule</strong>
+                <p class="info-description">
+                  Distributed in phases based on specific milestones.
+                </p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-primary yellow">
+              <h5 class="card-primary__title">Ripple DEX Listing</h5>
+              <div class="card-primary__info">
+                <strong>50%</strong>
+                <p>50,000,000 XRT</p>
+              </div>
+            </div>
+            <div class="distirbution-body__card card card-primary blue extend">
+              <h5 class="card-primary__title">Staking Rewards</h5>
+              <div class="card-primary__info">
+                <strong>10%</strong>
+                <p>10,000,000 XRT</p>
+                <span
+                  >Designed for high staking rewards in the initial
+                  phases.</span
+                >
+              </div>
+            </div>
+            <div class="card-group">
+              <div class="card-group__card card card-pricing">
+                <div class="card-pricing__header">
+                  <img src="assets/img/dollar.png" alt="Dollar" />
+                  <strong class="info-title">Pricing</strong>
+                </div>
+                <ul class="card-pricing__content">
+                  <li class="price">
+                    <span class="price-percentage">30%</span>
+                    <span class="price-number number1">0.010</span>
+                  </li>
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number2">0.015</span>
+                  </li>
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number3">0.025</span>
+                  </li>
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number4">0.030</span>
+                  </li>
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number5">0.035</span>
+                  </li>
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number6">0.050</span>
+                  </li>
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number7">0.070</span>
+                  </li>
+
+                  <li class="price">
+                    <span class="price-percentage">10%</span>
+                    <span class="price-number number8">0.100</span>
+                  </li>
+                </ul>
+                <!-- <div class="card-pricing__content">
+                  <img src="assets/img/content.png" alt="content" />
+                </div> -->
+              </div>
+              <div class="card-group__card card card-secondary pre">
+                <img
+                  class="card-secondary__icon"
+                  src="assets/img/Calendar.png"
+                  alt="calendar"
+                />
+                <div class="card-secondary__info">
+                  <strong class="info-title">Pre-Sale Date</strong>
+                  <p class="info-description">
+                    From 29 January to 30 May 2025
+                  </p>
+                </div>
+              </div>
+              <div class="card-group__card card card-primary pink">
+                <h5 class="card-primary__title">Release Amount</h5>
+                <div class="card-primary__info">
+                  <strong>5%</strong>
+                  <p>5,000,000 tokens per quarte</p>
+                </div>
+              </div>
+              <div class="card-group__card card card-secondary">
+                <img
+                  class="card-secondary__icon"
+                  src="assets/img/Gift.png"
+                  alt="calendar"
+                />
+                <div class="card-secondary__info">
+                  <h6 class="info-title">Rewards Degradation</h6>
+                  <p class="info-description">
+                    Staking rewards will decrease over time to ensure
+                    sustainability.
+                  </p>
+                </div>
+              </div>
+              <div class="card-group__card card card-notitle">
+                <img
+                  class="card-notitle__icon"
+                  src="assets/img/Waterdrop.png"
+                  alt="calendar"
+                />
+                <p class="card-notitle__description">
+                  Tokens will be released gradually to maintain liquidity and
+                  avoid market volatility.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Fair Distribution -->
+
+      <!-- Begin Staking Section -->
+      <section id="staking" class="staking">
+        <div class="container">
+          <div class="staking-info">
+            <div class="info-head">
+              <h2 class="info-header__title">Staking Mechanics</h2>
+              <p class="info-header__description">
+                The token distribution strategy is as follows:
+              </p>
+            </div>
+            <ul class="info-body">
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/stopwatch.png"
+                  alt="stopwatch"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    High Rewards for Early Stakers
+                  </h4>
+                  <p class="info-description">
+                    Early participants in staking pools will receive higher
+                    returns.
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/stopwatch.png"
+                  alt="stopwatch"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    Rewards Reduction
+                  </h4>
+                  <p class="info-description">
+                    Staking rewards will degrade over time, shifting focus to
+                    long-term ecosystem engagement.
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/dollar.png"
+                  alt="dollar"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    Eligibility
+                  </h4>
+                  <p class="info-description">
+                    Users must lock XRT for a minimum period [e.g., 30, 60, or
+                    90 days] to earn rewards.
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/command.png"
+                  alt="command"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    Distribution
+                  </h4>
+                  <p class="info-description">
+                    Staking rewards are distributed from the reserved 20,000,000
+                    XRT supply.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <picture class="staking-image"
+            ><img src="assets/img/staking-bg.png" alt="staking"
+          /></picture>
+        </div>
+      </section>
+      <!-- End Staking Section -->
+
+      <!-- Begin Supply Section -->
+      <section id="supply" class="supply">
+        <div class="container">
+          <picture class="supply-image">
+            <img src="assets/img/supply-bg.png" alt="supply" />
+          </picture>
+          <div class="supply-info">
+            <div class="info-head">
+              <h2 class="info-header__title">Supply Dynamics</h2>
+              <p class="info-header__description">
+                The token distribution strategy is as follows:
+              </p>
+            </div>
+            <ul class="info-body">
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/stopwatch.png"
+                  alt="stopwatch"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    Capped Supply
+                  </h4>
+                  <p class="info-description">
+                    Total supply is fixed at 100,000,000 XRT.
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/stopwatch.png"
+                  alt="stopwatch"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    Market Circulation
+                  </h4>
+                  <p class="info-description">
+                    Tokens are introduced gradually through pre-sale, staking
+                    rewards, airdrops, and Ripple DEX listings.
+                  </p>
+                </div>
+              </li>
+              <li class="info-body__card card card-normal">
+                <img
+                  class="card-normal__icon"
+                  src="assets/img/dollar.png"
+                  alt="dollar"
+                />
+                <div class="card-normal__info">
+                  <h4 class="info-title">
+                    Deflationary Measures
+                  </h4>
+                  <p class="info-description">
+                    Future token burns may be implemented to support price
+                    stability (basedon community needs).
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- End Supply Section -->
+
+      <!-- Begin Roadmap Section -->
+      <section id="roadmap" class="roadmap">
+        <div class="container">
+          <div class="roadmap-header">
+            <h2 class="roadmap-header__title">Roadmap</h2>
+            <p class="roadmap-header__description">
+              The token distribution strategy is as follows:
+            </p>
+          </div>
+          <div class="roadmap-chart">
+            <picture class="chart-background"
+              ><img class="chart-background__image" alt="roadmap"
+            /></picture>
+            <div class="chart-card card-done presale-done">
+              <img
+                class="card-done__image"
+                src="assets/img/icon1.png"
+                alt="done"
+              />
+              <div class="card-done__content">
+                <h5>Pre-Sale Launch</h5>
+                <p>January 24, 2025</p>
+              </div>
+            </div>
+            <div class="chart-card card-done airdrop-done">
+              <img
+                class="card-done__image"
+                src="assets/img/icon1.png"
+                alt="done"
+              />
+              <div class="card-done__content">
+                <h5>Airdrop Campaigns</h5>
+                <p>February 24, 2025</p>
+              </div>
+            </div>
+            <div class="chart-card card-now">
+              <div class="card-now__image">
+                <img src="assets/img/icon2.png" alt="done" />
+              </div>
+              <div class="card-now__content">
+                <h5>Current position</h5>
+                <p>April 16, 2025</p>
+              </div>
+            </div>
+            <div class="chart-card card-next">
+              <div class="card-next__image">
+                <img src="assets/img/icon3.png" alt="done" />
+              </div>
+              <div class="card-next__content">
+                <h5>Staking Program Activation</h5>
+                <p>July 24, 2025</p>
+              </div>
+            </div>
+            <div class="chart-card card-future listing-future">
+              <div class="card-future__image">
+                <img src="assets/img/icon4.png" alt="done" />
+              </div>
+              <div class="card-future__content">
+                <h5>Ripple DEX Listings Begin</h5>
+                <p>August 24, 2025</p>
+              </div>
+            </div>
+            <div class="chart-card card-future expansion-future">
+              <div class="card-future__image">
+                <img src="assets/img/icon5.png" alt="done" />
+              </div>
+              <div class="card-future__content">
+                <h5>Ecosystem Expansion</h5>
+                <p>Partnerships, developer grants, and user incentives.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="roadmap-mobilechart">
+          <picture class="roadmap-mobilechart__background">
+            <img alt="roadmap-mobile"
+          /></picture>
+          <div class="roadmap-mobilechart__card card-mobile presale-mobile">
+            <h5>Pre-Sale Launch</h5>
+            <span>January 24, 2025</span>
+          </div>
+          <div class="roadmap-mobilechart__card card-mobile airdrop-mobile">
+            <h5>Airdrop Campaigns</h5>
+            <span>February 24, 2025</span>
+          </div>
+          <div class="roadmap-mobilechart__card card-mobile staking-mobile">
+            <h5>Staking Program Activation</h5>
+            <span>July 24, 2025</span>
+          </div>
+          <div class="roadmap-mobilechart__card card-mobile listing-mobile">
+            <h5>Ripple DEX Listings Begin</h5>
+            <span>August 24, 2025</span>
+          </div>
+          <div class="roadmap-mobilechart__card card-mobile expansion-mobile">
+            <h5>Ecosystem Expansion</h5>
+            <span>Partnerships, developer grants, and user incentives.</span>
+          </div>
+        </div>
+      </section>
+      <!-- End Roadmap Section -->
+
+      <!-- Begin Risk Section -->
+      <section id="risk" class="risk">
+        <div class="container">
+          <div class="risk-header">
+            <h2 class="risk-header__title">Risks and Mitigation</h2>
+            <p class="risk-header__description">
+              We make your we are on the right track.
+            </p>
+          </div>
+          <ul class="risk-info">
+            <li class="risk-info__card card">
+              <img class="card-icon" src="assets/img/Plain.png" alt="Plain" />
+              <div class="card-info">
+                <h6 class="card-info__title">Market Volatility</h6>
+                <p class="card-info__description">
+                  Gradual token release ensures stability and minimizes
+                  speculation.
+                </p>
+              </div>
+            </li>
+            <li class="risk-info__card card">
+              <img class="card-icon" src="assets/img/Command.png" alt="Plain" />
+              <div class="card-info">
+                <h6 class="card-info__title">Adoption Challenges</h6>
+                <p class="card-info__description">
+                  Airdrops and staking rewards incentivize early engagement and
+                  long-term participation.
+                </p>
+              </div>
+            </li>
+            <li class="risk-info__card card">
+              <img
+                class="card-icon"
+                src="assets/img/Calendar.png"
+                alt="Plain"
+              />
+              <div class="card-info">
+                <h6 class="card-info__title">Regulatory Compliance</h6>
+                <p class="card-info__description">
+                  Proactively aligning with applicable regulations to reduce
+                  risks.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- End Risk Section -->
+
+      <!-- Begin Airdrop Section -->
+      <section id="airdrop" class="airdrop">
+        <div class="container">
+          <span class="airdrop-badge"> LIMITED TIME EVENT</span>
+          <h2 class="airdrop-title">
+            <span>1,000,000</span> XRT Airdrop<br />
+            Claim Yours Now!
+          </h2>
+          <p class="airdrop-description">
+            Join the Airdrop in Seconds!<br />
+            Enter your email to reserve your share of 1,000,000 XRT – it’s that
+            simple!
+          </p>
+          <form class="airdrop-form">
+            <input
+              class="airdrop-form__input"
+              type="text"
+              placeholder="Email"
+            />
+            <button class="airdrop-form__button button-normal" type="submit">
+              JOIN
+            </button>
+          </form>
+        </div>
+        <picture class="airdrop-ripple"
+          ><img src="assets/img/airdrop-ripple.png" alt="airdrop"
+        /></picture>
+        <picture class="airdrop-decor__left"
+          ><img src="assets/img/decor-left.png" alt="decor-left"
+        /></picture>
+        <picture class="airdrop-decor__right"
+          ><img src="assets/img/decor-right.png" alt="decor-right"
+        /></picture>
+      </section>
+      <!-- End Airdrop Section -->
+    </main>
+    <!-- /Main -->
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="top-info">
+            <a class="info-logo" href="/">
+              <img
+                class="info-logo__image"
+                src="assets/img/logo-img.svg"
+                alt="Xrippled"
+              />
+              <span class="info-logo__text">Xrippled</span>
+            </a>
+            <div class="info-group">
+              <ul class="group-actions">
+                <li class="group-actions__link">
+                  <a href="#">
+                    <img src="assets/img/linkedin.svg" alt="LinkedIn"
+                  /></a>
+                </li>
+                <li class="group-actions__link">
+                  <a href="#"
+                    ><img src="assets/img/twitter.svg" alt="Twitter"
+                  /></a>
+                </li>
+                <li class="group-actions__link">
+                  <a href="#"
+                    ><img src="assets/img/instagram.svg" alt="Instagram"
+                  /></a>
+                </li>
+              </ul>
+              <span class="group-detail">
+                2443 Fillmore St #380-3880<br />
+                San Francisco, CA 94115
+              </span>
+            </div>
+          </div>
+          <ul class="top-links">
+            <li class="links-group">
+              <ul class="group-items">
+                <li class="group-items__item group-item__header">
+                  Product
+                </li>
+                <li class="group-items__item"><a href="#">Intelligence</a></li>
+                <li class="group-items__item"><a href="#">Ripple (XRP)</a></li>
+                <li class="group-items__item">
+                  <a href="#">Xrippled Token (XRT)</a>
+                </li>
+              </ul>
+            </li>
+            <li class="links-group">
+              <ul class="group-items">
+                <li class="group-items__item group-item__header">
+                  Why AM
+                </li>
+                <li class="group-items__item"><a href="#">Solutions</a></li>
+                <li class="group-items__item">
+                  <a href="#">Customer Stories</a>
+                </li>
+                <li class="group-items__item"><a href="#">About AM</a></li>
+                <li class="group-items__item">
+                  <button class="button-watch">
+                    <img src="assets/img/watch.svg" alt="watch" />
+                    <span>Watch Demo</span>
+                  </button>
+                </li>
+              </ul>
+            </li>
+            <li class="links-group">
+              <ul class="group-items">
+                <li class="group-items__item group-items__header">
+                  Resources
+                </li>
+                <li class="group-items__item"><a href="#">Blog</a></li>
+                <li class="group-items__item"><a href="#">Content Hub</a></li>
+                <li class="group-items__item"><a href="#">News</a></li>
+              </ul>
+            </li>
+            <li class="links-group">
+              <ul class="group-items">
+                <li class="group-items__item group-items__header">
+                  Contact
+                </li>
+                <li class="group-items__item">
+                  <a href="#">Partner With Us</a>
+                </li>
+                <li class="group-items__item"><a href="#">Get Support</a></li>
+                <li class="group-items__item"><a href="#">Join Our Team</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <hr class="footer-devider" />
+        <div class="footer-bottom">
+          <span class="bottom-copyright">
+            © 2025 Xrippled
+          </span>
+          <ul class="bottom-links">
+            <li class="bottom-links__link">
+              <a href="#">Privacy Policy</a>
+            </li>
+            <li class="bottom-links__link">
+              <a href="#">Terms of Service</a>
+            </li>
+            <li class="bottom-links__link">
+              <a href="#">GDPR</a>
+            </li>
+            <li class="bottom-links__link">
+              <a href="#">CCPA</a>
+            </li>
+            <li class="bottom-links__link">
+              <a href="#">Do Not Sell My Info</a>
+            </li>
+            <li class="bottom-links__link">
+              <a href="#">Trust and Security</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <picture class="footer-background">
+        <img
+          class="footer-background__image"
+          src="assets/img/footer-bg.png"
+          alt="footer-background"
+        />
+      </picture>
+    </footer>
+    <!-- /Footer -->
+
+    <!-- Scripts -->
+    <script src="assets/js/vendor/jquery-3.7.0.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"
+      integrity="sha512-XtmMtDEcNz2j7ekrtHvOVR4iwwaD6o/FUJe6+Zq+HgcCsk3kj4uSQQR8weQ2QVj1o0Pk6PwYLohm206ZzNfubg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="assets/js/libs.min.js"></script>
+    <script src="assets/js/main.min.js"></script>
+    <script src="assets/js/xrippled.js"></script>
+    <!-- /Scripts -->
+  </body>
+</html>

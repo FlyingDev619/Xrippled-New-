@@ -1,0 +1,103 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the header of the site/application.
+// -----------------------------------------------------------------------------
+.header {
+  position: fixed;
+  top: 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  overflow: visible;
+  min-width: 375px;
+  width: 100%;
+  z-index: 998;
+  background-color: transparent;
+
+  &--sticky {
+    @include themify($themes) {
+      background-color: themed("header-background");
+    }
+    backdrop-filter: blur(5px);
+  }
+
+  & .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 1440px;
+    padding: 20px 100px;
+    @include mq(tablet, max) {
+      padding: 20px 20px;
+    }
+  }
+
+  &-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    .info {
+      &-logo {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+        &__image {
+          width: 34px;
+          height: 34px;
+          @include mq(desktop, max) {
+            width: 20px;
+            height: 20px;
+          }
+        }
+        &__text {
+          font: 700 26px / 26px Trebuchet MS;
+          @include themify($themes) {
+            color: themed("text-primary");
+          }
+          @include mq(desktop, max) {
+            font: 700 24px / 24px Trebuchet MS;
+          }
+        }
+        &__text::after {
+          content: "\02D9";
+        }
+      }
+    }
+  }
+
+  &-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    .nav {
+      &-menu {
+        display: flex;
+        flex-direction: row;
+        gap: 32px;
+        list-style: none;
+        &__item {
+          & a {
+            font: 400 18px / 24px Trebuchet MS;
+            @include themify($themes) {
+              color: themed("secondary");
+            }
+          }
+
+          &.selected a {
+            font: 700 18px / 24px Trebuchet MS;
+          }
+        }
+        @include mq(tablet, max) {
+          display: none;
+        }
+      }
+    }
+  }
+
+  &-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+  }
+}

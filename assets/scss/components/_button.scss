@@ -1,0 +1,111 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the button component.
+// -----------------------------------------------------------------------------
+.button-primary {
+  border: 0.5px solid #e8e9ed;
+  border-radius: 10px;
+  padding: 8px;
+
+  @include themify($themes) {
+    background-color: themed("button-primary");
+    border-color: themed("border-primary");
+  }
+
+  img {
+    width: 16px;
+    height: 16px;
+
+    &.lang {
+      @include dark-mode() {
+        filter: invert(1);
+      }
+    }
+
+    &.theme {
+      @include themify($themes) {
+        content: url(themed("button-primary-theme"));
+      }
+    }
+  }
+  &:hover {
+    background-color: #c5cad1 !important;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+  }
+}
+
+.button-secondary {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  width: fit-content;
+  font: 700 12px / 18px "Trebuchet MS";
+  color: white;
+  background-color: #03a5ed;
+  img {
+    width: 16px;
+    height: 16px;
+  }
+  span {
+    @include mq(desktop, max) {
+      display: none;
+    }
+  }
+  &:hover {
+    background-color: #0072ba;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+  }
+  @include mq(desktop, max) {
+    padding: 9px;
+    width: fit-content;
+  }
+}
+
+.button-connect {
+  width: fit-content;
+  height: 44px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e8e9ed;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font: 700 14px / 20px Trebuchet MS;
+  color: white;
+  background-color: #03a5ed;
+  img {
+    width: 16px;
+    height: 16px;
+  }
+  &:hover {
+    background-color: #0072ba;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+  }
+}
+
+.button-normal {
+  width: 85px;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  background-color: #03a5ed;
+  box-shadow: 0px 1px 2px 0px #0000001f;
+  font: 700 16px / 24px Trebuchet MS;
+  color: white;
+  letter-spacing: 4%;
+  text-align: center;
+  vertical-align: middle;
+
+  &:hover {
+    background-color: #0072ba;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+  }
+}

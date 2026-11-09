@@ -1,0 +1,46 @@
+.slider {
+  position: relative;
+  padding-top: 3rem;
+  height: 60rem;
+  @include mq(tablet) {
+    padding-top: 7.5rem;
+    height: vw(905px);
+  }
+  &-bg {
+    position: absolute;
+    inset: 0;
+    @include cover-image;
+    z-index: -1;
+  }
+  .section-copy {
+    @include mq(tablet) {
+      margin-top: 1rem;
+      margin-inline: auto;
+      max-width: 82rem;
+    }
+  }
+  .section-info {
+    position: relative;
+    z-index: 2;
+  }
+  &-wrapper {
+    position: absolute;
+    padding-block: 2.5rem;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba($clr-primary, 0.8);
+  }
+  &-slides {
+    @include mq(tablet) {
+      padding-inline: 1.5rem;
+    }
+  }
+  &-slide {
+    margin-inline: 0.5rem;
+    height: 13.5rem;
+    img {
+      @include cover-image;
+    }
+  }
+}
